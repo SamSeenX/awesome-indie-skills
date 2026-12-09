@@ -1,0 +1,18 @@
+{
+  "slug": "firecrawl-mcp",
+  "name": "Firecrawl MCP",
+  "tagline": "Web scraping, crawling, and structured data extraction MCP server.",
+  "description": "Official Firecrawl MCP server giving AI agents clean markdown scraping, search, and structured extraction from any website.",
+  "type": "mcp",
+  "category": "data-analytics",
+  "repo": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "install": "npx -y firecrawl-mcp",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["mcp", "scraping", "crawling", "data"],
+  "license": "MIT",
+  "author": {
+    "name": "Firecrawl",
+    "github": "firecrawl"
+  },
+  "addedAt": "2026-12-09"
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.2.0] - 2026-12-09
+### Added
+- Curated 15 additional verified entries across all 4 types (`skill`, `mcp`, `template`, `cli`) and all 7 categories, bringing the directory to 17 total entries.
+
 ## [1.1.0] - 2026-12-09
 ### Fixed
 - Replaced custom `web/` SSG with the official `SamSeenX/Vanilla-SSG-by-SamSeen` template (`tokens.css` 3-style theme contract, `theme-manager.js`, `UI_UX_PLAYBOOK.md`, Vite + Smart Asset Inliner).

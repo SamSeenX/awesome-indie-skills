@@ -1,0 +1,18 @@
+{
+  "slug": "caveman",
+  "name": "Caveman",
+  "tagline": "Ultra-compressed communication skill that cuts AI token usage by ~75%.",
+  "description": "Agent skill and local proxy for ultra-compressed, high-signal responses while preserving full technical accuracy across coding workflows.",
+  "type": "skill",
+  "category": "productivity",
+  "repo": "https://github.com/JuliusBrussee/caveman",
+  "install": "npx skills add JuliusBrussee/caveman",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["tokens", "compression", "productivity", "prompting"],
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Julius Brussee",
+    "github": "JuliusBrussee"
+  },
+  "addedAt": "2026-12-09"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "imp-cli",
+  "name": "Imp-CLI",
+  "tagline": "Streamline web image compression and asset optimization from the terminal.",
+  "description": "Lightweight CLI tool for batch-optimizing images for web performance, Core Web Vitals, and static site deployments.",
+  "type": "cli",
+  "category": "design-graphics",
+  "repo": "https://github.com/SamSeenX/Imp-CLI",
+  "install": "git clone https://github.com/SamSeenX/Imp-CLI.git",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex"],
+  "tags": ["cli", "images", "optimization", "web-perf"],
+  "license": "MIT",
+  "author": {
+    "name": "SamSeen",
+    "github": "SamSeenX"
+  },
+  "addedAt": "2026-12-09"
+}

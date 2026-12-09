@@ -1,15 +1,300 @@
 {
   "generatedAt": "2026-12-09",
-  "count": 2,
+  "count": 17,
   "categories": [
+    "data-analytics",
     "design-graphics",
+    "dev-workflow",
+    "devops-deploy",
+    "productivity",
+    "testing-qa",
     "web-templates"
   ],
   "types": [
+    "cli",
+    "mcp",
     "skill",
     "template"
   ],
   "entries": [
+    {
+      "slug": "callstack-agent-skills",
+      "name": "Callstack Agent Skills",
+      "tagline": "Agent-optimized React Native performance and architecture skills.",
+      "description": "Collection of React Native and Expo best-practice skills for FPS optimization, bundle size, native modules, and brownfield migration.",
+      "type": "skill",
+      "category": "dev-workflow",
+      "repo": "https://github.com/callstackincubator/agent-skills",
+      "install": "npx skills add callstackincubator/agent-skills",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "react-native",
+        "expo",
+        "mobile",
+        "performance"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "Callstack",
+        "github": "callstackincubator"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "caveman",
+      "name": "Caveman",
+      "tagline": "Ultra-compressed communication skill that cuts AI token usage by ~75%.",
+      "description": "Agent skill and local proxy for ultra-compressed, high-signal responses while preserving full technical accuracy across coding workflows.",
+      "type": "skill",
+      "category": "productivity",
+      "repo": "https://github.com/JuliusBrussee/caveman",
+      "install": "npx skills add JuliusBrussee/caveman",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "tokens",
+        "compression",
+        "productivity",
+        "prompting"
+      ],
+      "license": "Apache-2.0",
+      "author": {
+        "name": "Julius Brussee",
+        "github": "JuliusBrussee"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "cloudflare-skills",
+      "name": "Cloudflare Skills",
+      "tagline": "Official agent skills for building on Cloudflare Workers, D1, and Wrangler.",
+      "description": "Official collection of Agent Skills teaching AI assistants Cloudflare Workers best practices, Durable Objects, Sandbox SDK, and Wrangler CLI.",
+      "type": "skill",
+      "category": "devops-deploy",
+      "repo": "https://github.com/cloudflare/skills",
+      "install": "npx skills add cloudflare/skills",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "cloudflare",
+        "workers",
+        "wrangler",
+        "deploy"
+      ],
+      "license": "Apache-2.0",
+      "author": {
+        "name": "Cloudflare",
+        "github": "cloudflare"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "context7-mcp",
+      "name": "Context7 MCP",
+      "tagline": "Up-to-date library documentation MCP server for AI coding agents.",
+      "description": "Fetches current, version-specific documentation and code examples directly into your AI coding assistant's context.",
+      "type": "mcp",
+      "category": "dev-workflow",
+      "repo": "https://github.com/upstash/context7-mcp",
+      "install": "npx -y @upstash/context7-mcp",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "mcp",
+        "docs",
+        "context",
+        "upstash"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "Upstash",
+        "github": "upstash"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "firecrawl-mcp",
+      "name": "Firecrawl MCP",
+      "tagline": "Web scraping, crawling, and structured data extraction MCP server.",
+      "description": "Official Firecrawl MCP server giving AI agents clean markdown scraping, search, and structured extraction from any website.",
+      "type": "mcp",
+      "category": "data-analytics",
+      "repo": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "install": "npx -y firecrawl-mcp",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "mcp",
+        "scraping",
+        "crawling",
+        "data"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "Firecrawl",
+        "github": "firecrawl"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "github-mcp",
+      "name": "GitHub MCP Server",
+      "tagline": "Official GitHub MCP server for repos, issues, PRs, and code search.",
+      "description": "Connect AI coding assistants directly to GitHub repositories, pull requests, issues, and workflow runs via Model Context Protocol.",
+      "type": "mcp",
+      "category": "dev-workflow",
+      "repo": "https://github.com/github/github-mcp-server",
+      "install": "docker run -i --rm ghcr.io/github/github-mcp-server",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "mcp",
+        "github",
+        "git",
+        "prs"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "GitHub",
+        "github": "github"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "gstack",
+      "name": "gstack",
+      "tagline": "Fast headless browser QA, code review, and safety guardrails for AI agents.",
+      "description": "Ship agent-written code you can trust with automated browser QA, site dogfooding, and destructive-command safety checks.",
+      "type": "skill",
+      "category": "testing-qa",
+      "repo": "https://github.com/garrytan/gstack",
+      "install": "npx skills add garrytan/gstack",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex"
+      ],
+      "tags": [
+        "qa",
+        "browser",
+        "testing",
+        "review"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "Garry Tan",
+        "github": "garrytan"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "imp-cli",
+      "name": "Imp-CLI",
+      "tagline": "Streamline web image compression and asset optimization from the terminal.",
+      "description": "Lightweight CLI tool for batch-optimizing images for web performance, Core Web Vitals, and static site deployments.",
+      "type": "cli",
+      "category": "design-graphics",
+      "repo": "https://github.com/SamSeenX/Imp-CLI",
+      "install": "git clone https://github.com/SamSeenX/Imp-CLI.git",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex"
+      ],
+      "tags": [
+        "cli",
+        "images",
+        "optimization",
+        "web-perf"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "SamSeen",
+        "github": "SamSeenX"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "playwright-mcp",
+      "name": "Playwright MCP",
+      "tagline": "Official Playwright MCP server for browser automation and E2E testing.",
+      "description": "Enables AI agents to interact with web pages using structured accessibility snapshots for reliable browser testing and automation.",
+      "type": "mcp",
+      "category": "testing-qa",
+      "repo": "https://github.com/microsoft/playwright-mcp",
+      "install": "npx -y @playwright/mcp@latest",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "mcp",
+        "playwright",
+        "browser",
+        "testing"
+      ],
+      "license": "Apache-2.0",
+      "author": {
+        "name": "Microsoft",
+        "github": "microsoft"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "sentry-mcp",
+      "name": "Sentry MCP",
+      "tagline": "Inspect Sentry issues, stack traces, and performance data from AI agents.",
+      "description": "Official Sentry MCP server enabling AI assistants to query errors, analyze stack traces, and debug production issues.",
+      "type": "mcp",
+      "category": "testing-qa",
+      "repo": "https://github.com/getsentry/sentry-mcp",
+      "install": "npx -y @sentry/mcp-server",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "mcp",
+        "sentry",
+        "debugging",
+        "errors"
+      ],
+      "license": "FSL-1.1-Apache-2.0",
+      "author": {
+        "name": "Sentry",
+        "github": "getsentry"
+      },
+      "addedAt": "2026-12-09"
+    },
     {
       "slug": "ssg-samseen",
       "name": "Vanilla SSG by SamSeen",
@@ -32,6 +317,145 @@
         "seo",
         "vanilla-js",
         "template"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "SamSeen",
+        "github": "SamSeenX"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "stripe-agent-toolkit",
+      "name": "Stripe Agent Toolkit",
+      "tagline": "Official Stripe skills and toolkit for building AI-powered payment workflows.",
+      "description": "Integrate Stripe APIs, subscriptions, and payment links into AI agents with official SDKs and Agent Skills.",
+      "type": "skill",
+      "category": "dev-workflow",
+      "repo": "https://github.com/stripe/agent-toolkit",
+      "install": "npx skills add stripe/agent-toolkit",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "stripe",
+        "payments",
+        "saas",
+        "api"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "Stripe",
+        "github": "stripe"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "supabase-mcp",
+      "name": "Supabase MCP",
+      "tagline": "Connect Supabase databases, SQL queries, migrations, and logs to AI agents.",
+      "description": "Official MCP server for managing Supabase projects, inspecting tables, running SQL, and deploying edge functions from your AI assistant.",
+      "type": "mcp",
+      "category": "data-analytics",
+      "repo": "https://github.com/supabase-community/supabase-mcp",
+      "install": "npx -y @supabase/mcp-server-supabase",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "mcp",
+        "supabase",
+        "postgres",
+        "database"
+      ],
+      "license": "Apache-2.0",
+      "author": {
+        "name": "Supabase Community",
+        "github": "supabase-community"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "superpowers",
+      "name": "Superpowers",
+      "tagline": "Agentic skills framework for TDD, planning, and structured dev workflows.",
+      "description": "A complete software development methodology for AI coding agents covering brainstorming, planning, test-driven development, and code review.",
+      "type": "skill",
+      "category": "dev-workflow",
+      "repo": "https://github.com/obra/superpowers",
+      "install": "npx skills add obra/superpowers",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "tdd",
+        "planning",
+        "workflow",
+        "skills"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "Jesse Vincent",
+        "github": "obra"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "vanilla-cms",
+      "name": "Vanilla CMS",
+      "tagline": "Zero-bloat Vanilla JS/CSS content management template for static sites.",
+      "description": "Clean, dependency-free Vanilla JavaScript and CSS content management starter designed for fast, maintainable web projects.",
+      "type": "template",
+      "category": "web-templates",
+      "repo": "https://github.com/SamSeenX/Vanilla-CMS",
+      "install": "git clone https://github.com/SamSeenX/Vanilla-CMS.git",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "cms",
+        "vanilla-js",
+        "template",
+        "web"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "SamSeen",
+        "github": "SamSeenX"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "vs-line-counter",
+      "name": "VSLineCounter",
+      "tagline": "Fast line-count utility for enforcing modular file-size limits.",
+      "description": "Lightweight developer utility for tracking source file line counts and keeping codebases modular and AI-context friendly.",
+      "type": "cli",
+      "category": "productivity",
+      "repo": "https://github.com/SamSeenX/VSLineCounter",
+      "install": "git clone https://github.com/SamSeenX/VSLineCounter.git",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Cursor"
+      ],
+      "tags": [
+        "cli",
+        "modularity",
+        "metrics",
+        "productivity"
       ],
       "license": "MIT",
       "author": {

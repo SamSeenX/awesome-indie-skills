@@ -1,0 +1,18 @@
+{
+  "slug": "vs-line-counter",
+  "name": "VSLineCounter",
+  "tagline": "Fast line-count utility for enforcing modular file-size limits.",
+  "description": "Lightweight developer utility for tracking source file line counts and keeping codebases modular and AI-context friendly.",
+  "type": "cli",
+  "category": "productivity",
+  "repo": "https://github.com/SamSeenX/VSLineCounter",
+  "install": "git clone https://github.com/SamSeenX/VSLineCounter.git",
+  "compatibleTools": ["Antigravity", "Claude Code", "Cursor"],
+  "tags": ["cli", "modularity", "metrics", "productivity"],
+  "license": "MIT",
+  "author": {
+    "name": "SamSeen",
+    "github": "SamSeenX"
+  },
+  "addedAt": "2026-12-09"
+}

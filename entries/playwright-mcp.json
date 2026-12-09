@@ -1,0 +1,18 @@
+{
+  "slug": "playwright-mcp",
+  "name": "Playwright MCP",
+  "tagline": "Official Playwright MCP server for browser automation and E2E testing.",
+  "description": "Enables AI agents to interact with web pages using structured accessibility snapshots for reliable browser testing and automation.",
+  "type": "mcp",
+  "category": "testing-qa",
+  "repo": "https://github.com/microsoft/playwright-mcp",
+  "install": "npx -y @playwright/mcp@latest",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["mcp", "playwright", "browser", "testing"],
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Microsoft",
+    "github": "microsoft"
+  },
+  "addedAt": "2026-12-09"
+}

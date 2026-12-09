@@ -1,0 +1,18 @@
+{
+  "slug": "github-mcp",
+  "name": "GitHub MCP Server",
+  "tagline": "Official GitHub MCP server for repos, issues, PRs, and code search.",
+  "description": "Connect AI coding assistants directly to GitHub repositories, pull requests, issues, and workflow runs via Model Context Protocol.",
+  "type": "mcp",
+  "category": "dev-workflow",
+  "repo": "https://github.com/github/github-mcp-server",
+  "install": "docker run -i --rm ghcr.io/github/github-mcp-server",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["mcp", "github", "git", "prs"],
+  "license": "MIT",
+  "author": {
+    "name": "GitHub",
+    "github": "github"
+  },
+  "addedAt": "2026-12-09"
+}

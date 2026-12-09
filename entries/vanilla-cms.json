@@ -1,0 +1,18 @@
+{
+  "slug": "vanilla-cms",
+  "name": "Vanilla CMS",
+  "tagline": "Zero-bloat Vanilla JS/CSS content management template for static sites.",
+  "description": "Clean, dependency-free Vanilla JavaScript and CSS content management starter designed for fast, maintainable web projects.",
+  "type": "template",
+  "category": "web-templates",
+  "repo": "https://github.com/SamSeenX/Vanilla-CMS",
+  "install": "git clone https://github.com/SamSeenX/Vanilla-CMS.git",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["cms", "vanilla-js", "template", "web"],
+  "license": "MIT",
+  "author": {
+    "name": "SamSeen",
+    "github": "SamSeenX"
+  },
+  "addedAt": "2026-12-09"
+}
