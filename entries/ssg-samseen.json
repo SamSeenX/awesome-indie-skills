@@ -1,0 +1,19 @@
+{
+  "slug": "ssg-samseen",
+  "name": "Vanilla SSG by SamSeen",
+  "tagline": "AI-friendly Vanilla JS static site generator template for fast, SEO-ready websites.",
+  "description": "Zero-bloat static site generator template built with Vanilla JS/CSS, clean modular architecture, automatic sitemap generation, and Cloudflare Pages deployment.",
+  "type": "template",
+  "category": "web-templates",
+  "repo": "https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen",
+  "homepage": "https://ssg.samseen.dev/",
+  "install": "git clone https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen.git",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["ssg", "static-site", "seo", "vanilla-js", "template"],
+  "license": "MIT",
+  "author": {
+    "name": "SamSeen",
+    "github": "SamSeenX"
+  },
+  "addedAt": "2026-12-09"
+}

@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-12-09",
+  "count": 2,
+  "categories": [
+    "design-graphics",
+    "web-templates"
+  ],
+  "types": [
+    "skill",
+    "template"
+  ],
+  "entries": [
+    {
+      "slug": "ssg-samseen",
+      "name": "Vanilla SSG by SamSeen",
+      "tagline": "AI-friendly Vanilla JS static site generator template for fast, SEO-ready websites.",
+      "description": "Zero-bloat static site generator template built with Vanilla JS/CSS, clean modular architecture, automatic sitemap generation, and Cloudflare Pages deployment.",
+      "type": "template",
+      "category": "web-templates",
+      "repo": "https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen",
+      "homepage": "https://ssg.samseen.dev/",
+      "install": "git clone https://github.com/SamSeenX/Vanilla-SSG-by-SamSeen.git",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "ssg",
+        "static-site",
+        "seo",
+        "vanilla-js",
+        "template"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "SamSeen",
+        "github": "SamSeenX"
+      },
+      "addedAt": "2026-12-09"
+    },
+    {
+      "slug": "zenimg",
+      "name": "ZenIMG",
+      "tagline": "Generate icons, diagrams, infographics, and hero banners via SVG-to-PNG.",
+      "description": "Zero-dependency Agent Skill for Antigravity, Claude Code, and Codex with 9 built-in visual styles, CSS theme extraction, and OpenGraph budget checks.",
+      "type": "skill",
+      "category": "design-graphics",
+      "repo": "https://github.com/SamSeenX/ZenIMG",
+      "homepage": "https://github.com/SamSeenX/ZenIMG",
+      "install": "npx skills add SamSeenX/ZenIMG",
+      "compatibleTools": [
+        "Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "tags": [
+        "svg",
+        "png",
+        "icons",
+        "infographics",
+        "opengraph"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "SamSeen",
+        "github": "SamSeenX"
+      },
+      "addedAt": "2026-12-09"
+    }
+  ]
+}

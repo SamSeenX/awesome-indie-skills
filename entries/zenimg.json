@@ -1,0 +1,19 @@
+{
+  "slug": "zenimg",
+  "name": "ZenIMG",
+  "tagline": "Generate icons, diagrams, infographics, and hero banners via SVG-to-PNG.",
+  "description": "Zero-dependency Agent Skill for Antigravity, Claude Code, and Codex with 9 built-in visual styles, CSS theme extraction, and OpenGraph budget checks.",
+  "type": "skill",
+  "category": "design-graphics",
+  "repo": "https://github.com/SamSeenX/ZenIMG",
+  "homepage": "https://github.com/SamSeenX/ZenIMG",
+  "install": "npx skills add SamSeenX/ZenIMG",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["svg", "png", "icons", "infographics", "opengraph"],
+  "license": "MIT",
+  "author": {
+    "name": "SamSeen",
+    "github": "SamSeenX"
+  },
+  "addedAt": "2026-12-09"
+}
