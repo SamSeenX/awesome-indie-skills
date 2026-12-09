@@ -1,0 +1,11 @@
+{
+  "name": "awesome-indie-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "catalog": "node scripts/build-catalog.mjs",
+    "build": "node scripts/build-catalog.mjs && node web/build.mjs"
+  }
+}
