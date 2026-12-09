@@ -35,7 +35,7 @@ function main() {
   <span class="dir-type-pill">Zero Star Gate &#8226; Day 1 Friendly</span>
   <h1 style="margin-top:0.75rem;">Discover Indie AI Agent Skills &amp; Tools</h1>
   <p style="color:var(--color-muted);max-width:44rem;">Open, merit-based directory for AI agent skills, MCP servers, templates, and CLIs. Public repo, valid license, and automated CI checks — no 500-star gate.</p>
-  <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.25rem;">
+  <div style="display:flex;gap:0.75rem;flex-wrap:wrap;justify-content:center;margin-top:1.25rem;">
     <a href="/submit/" class="btn btn-primary">Submit Your Skill</a>
     <a href="https://github.com/SamSeenX/awesome-indie-skills" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View on GitHub</a>
   </div>
@@ -43,9 +43,11 @@ function main() {
 <section aria-label="Directory">
   <div class="dir-controls">
     <input id="dir-search" class="dir-search" type="search" placeholder="Search skills, tags, or agents..." aria-label="Search skills">
-    ${renderFilterRow('Type', 'type', catalog.types)}
-    ${renderFilterRow('Category', 'category', catalog.categories, (c) => CATEGORY_LABELS[c] || c)}
-    ${renderFilterRow('Agent', 'tool', tools)}
+    <div class="dir-filters-bar">
+      ${renderFilterRow('Type', 'type', catalog.types)}
+      ${renderFilterRow('Category', 'category', catalog.categories, (c) => CATEGORY_LABELS[c] || c)}
+      ${renderFilterRow('Agent', 'tool', tools)}
+    </div>
   </div>
   <p id="dir-count" style="color:var(--color-muted);font-size:0.9rem;margin-bottom:1rem;">Showing ${catalog.entries.length} of ${catalog.entries.length} entries</p>
   <div class="dir-grid">${catalog.entries.map(renderCard).join('')}</div>

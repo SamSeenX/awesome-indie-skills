@@ -23,6 +23,13 @@
   outline-offset: 2px;
 }
 
+.dir-filters-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.25rem;
+  align-items: center;
+}
+
 .dir-filter-row {
   display: flex;
   flex-wrap: wrap;
