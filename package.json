@@ -6,6 +6,7 @@
   "scripts": {
     "validate": "node scripts/validate.mjs",
     "catalog": "node scripts/build-catalog.mjs",
-    "build": "node scripts/build-catalog.mjs && node web/build.mjs"
+    "dev": "npm --prefix web run dev",
+    "build": "node scripts/build-catalog.mjs && npm --prefix web ci && npm --prefix web run build"
   }
 }
