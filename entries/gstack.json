@@ -1,0 +1,18 @@
+{
+  "slug": "gstack",
+  "name": "gstack",
+  "tagline": "Fast headless browser QA, code review, and safety guardrails for AI agents.",
+  "description": "Ship agent-written code you can trust with automated browser QA, site dogfooding, and destructive-command safety checks.",
+  "type": "skill",
+  "category": "testing-qa",
+  "repo": "https://github.com/garrytan/gstack",
+  "install": "npx skills add garrytan/gstack",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex"],
+  "tags": ["qa", "browser", "testing", "review"],
+  "license": "MIT",
+  "author": {
+    "name": "Garry Tan",
+    "github": "garrytan"
+  },
+  "addedAt": "2026-12-09"
+}

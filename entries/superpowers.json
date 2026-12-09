@@ -1,0 +1,18 @@
+{
+  "slug": "superpowers",
+  "name": "Superpowers",
+  "tagline": "Agentic skills framework for TDD, planning, and structured dev workflows.",
+  "description": "A complete software development methodology for AI coding agents covering brainstorming, planning, test-driven development, and code review.",
+  "type": "skill",
+  "category": "dev-workflow",
+  "repo": "https://github.com/obra/superpowers",
+  "install": "npx skills add obra/superpowers",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["tdd", "planning", "workflow", "skills"],
+  "license": "MIT",
+  "author": {
+    "name": "Jesse Vincent",
+    "github": "obra"
+  },
+  "addedAt": "2026-12-09"
+}

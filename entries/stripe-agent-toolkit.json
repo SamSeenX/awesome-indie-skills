@@ -1,0 +1,18 @@
+{
+  "slug": "stripe-agent-toolkit",
+  "name": "Stripe Agent Toolkit",
+  "tagline": "Official Stripe skills and toolkit for building AI-powered payment workflows.",
+  "description": "Integrate Stripe APIs, subscriptions, and payment links into AI agents with official SDKs and Agent Skills.",
+  "type": "skill",
+  "category": "dev-workflow",
+  "repo": "https://github.com/stripe/agent-toolkit",
+  "install": "npx skills add stripe/agent-toolkit",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["stripe", "payments", "saas", "api"],
+  "license": "MIT",
+  "author": {
+    "name": "Stripe",
+    "github": "stripe"
+  },
+  "addedAt": "2026-12-09"
+}

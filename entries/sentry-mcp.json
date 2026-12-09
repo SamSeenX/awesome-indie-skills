@@ -1,0 +1,18 @@
+{
+  "slug": "sentry-mcp",
+  "name": "Sentry MCP",
+  "tagline": "Inspect Sentry issues, stack traces, and performance data from AI agents.",
+  "description": "Official Sentry MCP server enabling AI assistants to query errors, analyze stack traces, and debug production issues.",
+  "type": "mcp",
+  "category": "testing-qa",
+  "repo": "https://github.com/getsentry/sentry-mcp",
+  "install": "npx -y @sentry/mcp-server",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["mcp", "sentry", "debugging", "errors"],
+  "license": "FSL-1.1-Apache-2.0",
+  "author": {
+    "name": "Sentry",
+    "github": "getsentry"
+  },
+  "addedAt": "2026-12-09"
+}

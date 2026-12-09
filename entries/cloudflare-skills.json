@@ -1,0 +1,18 @@
+{
+  "slug": "cloudflare-skills",
+  "name": "Cloudflare Skills",
+  "tagline": "Official agent skills for building on Cloudflare Workers, D1, and Wrangler.",
+  "description": "Official collection of Agent Skills teaching AI assistants Cloudflare Workers best practices, Durable Objects, Sandbox SDK, and Wrangler CLI.",
+  "type": "skill",
+  "category": "devops-deploy",
+  "repo": "https://github.com/cloudflare/skills",
+  "install": "npx skills add cloudflare/skills",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["cloudflare", "workers", "wrangler", "deploy"],
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Cloudflare",
+    "github": "cloudflare"
+  },
+  "addedAt": "2026-12-09"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "supabase-mcp",
+  "name": "Supabase MCP",
+  "tagline": "Connect Supabase databases, SQL queries, migrations, and logs to AI agents.",
+  "description": "Official MCP server for managing Supabase projects, inspecting tables, running SQL, and deploying edge functions from your AI assistant.",
+  "type": "mcp",
+  "category": "data-analytics",
+  "repo": "https://github.com/supabase-community/supabase-mcp",
+  "install": "npx -y @supabase/mcp-server-supabase",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["mcp", "supabase", "postgres", "database"],
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Supabase Community",
+    "github": "supabase-community"
+  },
+  "addedAt": "2026-12-09"
+}

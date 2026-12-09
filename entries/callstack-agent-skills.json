@@ -1,0 +1,18 @@
+{
+  "slug": "callstack-agent-skills",
+  "name": "Callstack Agent Skills",
+  "tagline": "Agent-optimized React Native performance and architecture skills.",
+  "description": "Collection of React Native and Expo best-practice skills for FPS optimization, bundle size, native modules, and brownfield migration.",
+  "type": "skill",
+  "category": "dev-workflow",
+  "repo": "https://github.com/callstackincubator/agent-skills",
+  "install": "npx skills add callstackincubator/agent-skills",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["react-native", "expo", "mobile", "performance"],
+  "license": "MIT",
+  "author": {
+    "name": "Callstack",
+    "github": "callstackincubator"
+  },
+  "addedAt": "2026-12-09"
+}
