@@ -1,0 +1,143 @@
+/* Awesome Indie Skills Directory Controls & Cards (UI_UX_PLAYBOOK compliant) */
+.dir-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.dir-search {
+  width: 100%;
+  min-height: var(--touch-min);
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius-card);
+  border: var(--card-border);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font: inherit;
+  box-shadow: var(--card-shadow);
+}
+
+.dir-search:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.dir-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.dir-filter-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  margin-right: 0.25rem;
+}
+
+.pill-toggle {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-min);
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radius-chip);
+  border: var(--card-border);
+  background: var(--color-surface-alt);
+  color: var(--color-ink);
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform var(--transition-fast), background var(--transition-fast), color var(--transition-fast);
+}
+
+.pill-toggle:active { transform: scale(0.96); }
+
+.pill-toggle[aria-pressed='true'] {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+
+.dir-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 1.25rem;
+}
+
+.dir-card {
+  background: var(--color-surface);
+  border: var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--card-shadow);
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  transition: transform var(--transition-fast);
+}
+
+.dir-card:hover { transform: translateY(-2px); }
+
+.dir-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.dir-card-title { font-size: 1.15rem; font-weight: 700; margin: 0; }
+
+.dir-type-pill {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-chip);
+  background: var(--color-accent-2-soft);
+  color: var(--color-accent-2-ink);
+}
+
+.dir-install {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: var(--color-surface-alt);
+  border-radius: var(--radius-sm);
+  padding: 0.4rem 0.65rem;
+}
+
+.dir-install code {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-accent-soft-ink);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.dir-copy-btn {
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+  padding: 0 0.75rem;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: var(--color-surface);
+  color: var(--color-accent);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dir-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+.dir-tag {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-chip);
+  background: var(--color-accent-soft);
+  color: var(--color-accent-soft-ink);
+}
