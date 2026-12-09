@@ -73,7 +73,7 @@
   <span class="dir-type-pill">Zero Star Gate &#8226; Day 1 Friendly</span>
   <h1 style="margin-top:0.75rem;">Discover Indie AI Agent Skills &amp; Tools</h1>
   <p style="color:var(--color-muted);max-width:44rem;">Open, merit-based directory for AI agent skills, MCP servers, templates, and CLIs. Public repo, valid license, and automated CI checks — no 500-star gate.</p>
-  <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.25rem;">
+  <div style="display:flex;gap:0.75rem;flex-wrap:wrap;justify-content:center;margin-top:1.25rem;">
     <a href="/submit/" class="btn btn-primary">Submit Your Skill</a>
     <a href="https://github.com/SamSeenX/awesome-indie-skills" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View on GitHub</a>
   </div>
@@ -81,21 +81,23 @@
 <section aria-label="Directory">
   <div class="dir-controls">
     <input id="dir-search" class="dir-search" type="search" placeholder="Search skills, tags, or agents..." aria-label="Search skills">
-    <div class="dir-filter-row" role="group" aria-label="Filter by Type">
+    <div class="dir-filters-bar">
+      <div class="dir-filter-row" role="group" aria-label="Filter by Type">
     <span class="dir-filter-label">Type:</span>
     <button type="button" class="pill-toggle" data-filter-group="type" data-filter-value="" aria-pressed="true">All</button>
     <button type="button" class="pill-toggle" data-filter-group="type" data-filter-value="cli" aria-pressed="false">cli</button><button type="button" class="pill-toggle" data-filter-group="type" data-filter-value="mcp" aria-pressed="false">mcp</button><button type="button" class="pill-toggle" data-filter-group="type" data-filter-value="skill" aria-pressed="false">skill</button><button type="button" class="pill-toggle" data-filter-group="type" data-filter-value="template" aria-pressed="false">template</button>
   </div>
-    <div class="dir-filter-row" role="group" aria-label="Filter by Category">
+      <div class="dir-filter-row" role="group" aria-label="Filter by Category">
     <span class="dir-filter-label">Category:</span>
     <button type="button" class="pill-toggle" data-filter-group="category" data-filter-value="" aria-pressed="true">All</button>
     <button type="button" class="pill-toggle" data-filter-group="category" data-filter-value="data-analytics" aria-pressed="false">Data &amp; Analytics</button><button type="button" class="pill-toggle" data-filter-group="category" data-filter-value="design-graphics" aria-pressed="false">Design &amp; Graphics</button><button type="button" class="pill-toggle" data-filter-group="category" data-filter-value="dev-workflow" aria-pressed="false">Dev Workflow</button><button type="button" class="pill-toggle" data-filter-group="category" data-filter-value="devops-deploy" aria-pressed="false">DevOps &amp; Deploy</button><button type="button" class="pill-toggle" data-filter-group="category" data-filter-value="productivity" aria-pressed="false">Productivity</button><button type="button" class="pill-toggle" data-filter-group="category" data-filter-value="testing-qa" aria-pressed="false">Testing &amp; QA</button><button type="button" class="pill-toggle" data-filter-group="category" data-filter-value="web-templates" aria-pressed="false">Web Templates</button>
   </div>
-    <div class="dir-filter-row" role="group" aria-label="Filter by Agent">
+      <div class="dir-filter-row" role="group" aria-label="Filter by Agent">
     <span class="dir-filter-label">Agent:</span>
     <button type="button" class="pill-toggle" data-filter-group="tool" data-filter-value="" aria-pressed="true">All</button>
     <button type="button" class="pill-toggle" data-filter-group="tool" data-filter-value="Antigravity" aria-pressed="false">Antigravity</button><button type="button" class="pill-toggle" data-filter-group="tool" data-filter-value="Claude Code" aria-pressed="false">Claude Code</button><button type="button" class="pill-toggle" data-filter-group="tool" data-filter-value="Codex" aria-pressed="false">Codex</button><button type="button" class="pill-toggle" data-filter-group="tool" data-filter-value="Cursor" aria-pressed="false">Cursor</button>
   </div>
+    </div>
   </div>
   <p id="dir-count" style="color:var(--color-muted);font-size:0.9rem;margin-bottom:1rem;">Showing 17 of 17 entries</p>
   <div class="dir-grid"><article class="dir-card" data-entry data-type="skill" data-category="dev-workflow" data-tools="Antigravity|Claude Code|Codex|Cursor" data-search="callstack agent skills agent-optimized react native performance and architecture skills. collection of react native and expo best-practice skills for fps optimization, bundle size, native modules, and brownfield migration. react-native expo mobile performance antigravity claude code codex cursor">
