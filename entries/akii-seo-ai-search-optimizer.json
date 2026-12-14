@@ -1,0 +1,26 @@
+{
+  "slug": "akii-seo-ai-search-optimizer",
+  "name": "Akii SEO & AI Search Optimizer",
+  "tagline": "Claude Code skills for technical SEO audits, structured data and AI-search visibility.",
+  "description": "MIT-licensed skills for auditing technical SEO and proposing page-specific JSON-LD from visible page content. The plugin also includes skills for content planning and reviewing public AI-search visibility signals.",
+  "type": "skill",
+  "category": "dev-workflow",
+  "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+  "homepage": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/releases/tag/v3.0.4",
+  "install": "claude plugin marketplace add akii-technologies-ltd/akii-seo-ai-search-optimizer && claude plugin install akii-seo-ai-search-optimizer@akii",
+  "compatibleTools": [
+    "Claude Code"
+  ],
+  "tags": [
+    "technical-seo",
+    "structured-data",
+    "json-ld",
+    "claude-code"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Akii Technologies",
+    "github": "akii-technologies-ltd"
+  },
+  "addedAt": "2026-12-14"
+}
