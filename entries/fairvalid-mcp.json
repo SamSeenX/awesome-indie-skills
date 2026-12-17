@@ -1,0 +1,27 @@
+{
+  "slug": "fairvalid-mcp",
+  "name": "FairValid MCP integration",
+  "tagline": "Email verification and verified work-email discovery through hosted MCP",
+  "description": "Connect to FairValid for email verification, job results, credit balance and FairMatch work-email discovery. Account required;300 shared free credits monthly, optional paid credits. Public integration is MIT; hosted service is proprietary.",
+  "type": "mcp",
+  "category": "data-analytics",
+  "repo": "https://github.com/moonlitnayeem/fairvalid-ai",
+  "homepage": "https://fairvalid.com/help/mcp",
+  "install": "claude mcp add --transport http fairvalid https://mcp.fairvalid.com/mcp",
+  "compatibleTools": [
+    "Claude Code",
+    "Codex",
+    "Claude"
+  ],
+  "tags": [
+    "email-verification",
+    "lead-generation",
+    "mcp"
+  ],
+  "license": "MIT integration; proprietary service",
+  "author": {
+    "name": "MD Jannatul Nayeem",
+    "github": "moonlitnayeem"
+  },
+  "addedAt": "2026-12-17"
+}
