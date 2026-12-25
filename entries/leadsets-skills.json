@@ -1,0 +1,28 @@
+{
+  "slug": "leadsets-skills",
+  "name": "Leadsets GTM Skills",
+  "tagline": "Open-source B2B prospecting, enrichment, and email verification skills.",
+  "description": "Open-source SKILL.md workflows for B2B go-to-market tasks — searching 250M+ people and 80M+ companies, enriching contact and company records, verifying work emails, and tracking hiring signals via the Leadsets remote MCP server.",
+  "type": "skill",
+  "category": "productivity",
+  "repo": "https://github.com/leadsets/leadsets-skills",
+  "install": "npx skills add leadsets/leadsets-skills",
+  "compatibleTools": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ],
+  "tags": [
+    "b2b",
+    "sales",
+    "enrichment",
+    "gtm",
+    "mcp"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Leadsets",
+    "github": "leadsets"
+  },
+  "addedAt": "2026-12-25"
+}
