@@ -1,0 +1,19 @@
+{
+  "slug": "healthvietnam",
+  "name": "Health Vietnam Skills & MCP",
+  "tagline": "Clinical reference skills, 60 medical calculators, and Zero-PHI health MCP tools.",
+  "description": "Five portable SKILL.md reference skills (lab results, clinical Q&A, nutrition, maternal wellness, SEA navigation) plus a zero-auth read-only MCP server (https://healthvietnam.com/mcp) with 12 tools, 60 calculators, 52 quizzes, and 134,700+ Vietnam facilities.",
+  "type": "skill",
+  "category": "productivity",
+  "repo": "https://github.com/healthvietnam/healthvietnam.com",
+  "homepage": "https://healthvietnam.com",
+  "install": "npx skills add healthvietnam/healthvietnam.com --skill '*' -y",
+  "compatibleTools": ["Antigravity", "Claude Code", "Codex", "Cursor"],
+  "tags": ["health", "clinical-calculators", "nutrition", "mcp", "skills", "vietnam"],
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "Health Vietnam",
+    "github": "healthvietnam"
+  },
+  "addedAt": "2026-12-29"
+}
